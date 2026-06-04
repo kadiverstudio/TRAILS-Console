@@ -48,7 +48,7 @@ extension EmailMessage {
                      receivedAt: Date().addingTimeInterval(-3_600 * 6),
                      isRead: true),
         EmailMessage(id: UUID(),
-                     from: "support@musictrails.online",
+                     from: "support@musictrails.app",
                      subject: "New crash report: iOS 17.4 login flow",
                      preview: "Automated crash report from 3 devices running iOS 17.4. Stack trace attached.",
                      appTag: .musicTrails,

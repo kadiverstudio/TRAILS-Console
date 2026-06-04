@@ -15,10 +15,10 @@ Musician networking app — iOS + Android via Ionic/React/Capacitor 8.
 | Thing | Value |
 |---|---|
 | API (prod) | `https://api.musictrails.app` |
-| Web portal | `https://musictrails.online` (Next.js) |
+| Web portal | `https://musictrails.app` (Next.js) |
 | App / deep links | `https://musictrails.app` |
-| Auth server | `https://auth.musictrails.online` (FusionAuth) |
-| Media / CDN | `https://media.musictrails.online` (MinIO) |
+| Auth server | `https://auth.musictrails.app` (FusionAuth) |
+| Media / CDN | `https://media.musictrails.app` (MinIO) |
 | SignalR hub | `https://api.musictrails.app/hubs/messages` |
 | DB host (LAN) | `10.0.0.178:5432` (PostgreSQL) |
 | MinIO host (LAN) | `10.0.0.170:9000` |

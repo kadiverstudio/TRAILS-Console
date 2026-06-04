@@ -13,17 +13,34 @@ struct SidebarView: View {
 
             Label(SidebarItem.overview.title, systemImage: SidebarItem.overview.icon)
                 .tag(SidebarItem.overview)
+            Label(SidebarItem.executiveOs.title, systemImage: SidebarItem.executiveOs.icon)
+                .tag(SidebarItem.executiveOs)
 
             Section(SidebarSection.musicTrails.rawValue) {
                 row(.mtIssues,  badge: appState.issueService.mtOpenCount)
                 row(.mtSupport)
+                row(.mtSupportOps)
+                row(.mtSupportAutomation)
                 row(.mtDeploys)
+                row(.mtReleaseOps)
+                row(.mtReleaseEvidence)
+                row(.mtReleaseReadiness)
+                row(.mtLaunchOps)
+                row(.mtPostLaunch)
+                row(.mtBilling)
+                row(.mtFinalQa)
             }
 
             Section(SidebarSection.sceneTrails.rawValue) {
                 row(.stIssues,  badge: appState.issueService.stOpenCount)
                 row(.stSupport)
+                row(.stSupportOps)
+                row(.stSupportAutomation)
                 row(.stDeploys)
+                row(.stReleaseOps)
+                row(.stReleaseEvidence)
+                row(.stLaunchOps)
+                row(.stPostLaunch)
             }
 
             Section(SidebarSection.infrastructure.rawValue) {

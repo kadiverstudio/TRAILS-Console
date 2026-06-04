@@ -47,6 +47,19 @@
 		000000000000000000000126 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000026 /* Assets.xcassets */; };
 		000000000000000000000127 /* Config.plist in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000027 /* Config.plist */; };
 		000000000000000000000128 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 000000000000000000000028 /* WebKit.framework */; };
+		000000000000000000000129 /* SupportOpsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002B /* SupportOpsView.swift */; };
+		00000000000000000000012A /* SupportAutomationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002C /* SupportAutomationView.swift */; };
+		00000000000000000000012B /* ReleaseOpsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002D /* ReleaseOpsView.swift */; };
+		00000000000000000000012C /* ReleaseEvidenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002E /* ReleaseEvidenceView.swift */; };
+		00000000000000000000012D /* LaunchCommandCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000002F /* LaunchCommandCenterView.swift */; };
+		00000000000000000000012E /* PostLaunchOptimizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000030 /* PostLaunchOptimizationView.swift */; };
+		00000000000000000000012F /* ExecutiveOSView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000031 /* ExecutiveOSView.swift */; };
+		000000000000000000000130 /* SceneTrailsSupportOpsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000032 /* SceneTrailsSupportOpsView.swift */; };
+		000000000000000000000131 /* SceneTrailsSupportAutomationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000033 /* SceneTrailsSupportAutomationView.swift */; };
+		000000000000000000000132 /* SceneTrailsReleaseOpsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000034 /* SceneTrailsReleaseOpsView.swift */; };
+		000000000000000000000133 /* BillingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000035 /* BillingView.swift */; };
+		000000000000000000000134 /* ReleaseReadinessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000036 /* ReleaseReadinessView.swift */; };
+		000000000000000000000135 /* FinalQaHandoffView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000037 /* FinalQaHandoffView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -92,6 +105,19 @@
 		000000000000000000000028 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
 		000000000000000000000029 /* TRAILS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TRAILS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		00000000000000000000002A /* TRAILS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TRAILS.entitlements; sourceTree = "<group>"; };
+		00000000000000000000002B /* SupportOpsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportOpsView.swift; sourceTree = "<group>"; };
+		00000000000000000000002C /* SupportAutomationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportAutomationView.swift; sourceTree = "<group>"; };
+		00000000000000000000002D /* ReleaseOpsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseOpsView.swift; sourceTree = "<group>"; };
+		00000000000000000000002E /* ReleaseEvidenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseEvidenceView.swift; sourceTree = "<group>"; };
+		00000000000000000000002F /* LaunchCommandCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchCommandCenterView.swift; sourceTree = "<group>"; };
+		000000000000000000000030 /* PostLaunchOptimizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostLaunchOptimizationView.swift; sourceTree = "<group>"; };
+		000000000000000000000031 /* ExecutiveOSView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExecutiveOSView.swift; sourceTree = "<group>"; };
+		000000000000000000000032 /* SceneTrailsSupportOpsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneTrailsSupportOpsView.swift; sourceTree = "<group>"; };
+		000000000000000000000033 /* SceneTrailsSupportAutomationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneTrailsSupportAutomationView.swift; sourceTree = "<group>"; };
+		000000000000000000000034 /* SceneTrailsReleaseOpsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneTrailsReleaseOpsView.swift; sourceTree = "<group>"; };
+		000000000000000000000035 /* BillingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillingView.swift; sourceTree = "<group>"; };
+		000000000000000000000036 /* ReleaseReadinessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseReadinessView.swift; sourceTree = "<group>"; };
+		000000000000000000000037 /* FinalQaHandoffView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinalQaHandoffView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -229,6 +255,16 @@
 				000000000000000000000016 /* CrashReportView.swift */,
 				000000000000000000000017 /* SupportView.swift */,
 				000000000000000000000018 /* DeployHistoryView.swift */,
+				00000000000000000000002B /* SupportOpsView.swift */,
+				00000000000000000000002C /* SupportAutomationView.swift */,
+				00000000000000000000002D /* ReleaseOpsView.swift */,
+				00000000000000000000002E /* ReleaseEvidenceView.swift */,
+				00000000000000000000002F /* LaunchCommandCenterView.swift */,
+				000000000000000000000030 /* PostLaunchOptimizationView.swift */,
+				000000000000000000000031 /* ExecutiveOSView.swift */,
+				000000000000000000000035 /* BillingView.swift */,
+				000000000000000000000036 /* ReleaseReadinessView.swift */,
+				000000000000000000000037 /* FinalQaHandoffView.swift */,
 			);
 			path = MusicTrails;
 			sourceTree = "<group>";
@@ -240,6 +276,9 @@
 				00000000000000000000001A /* SceneTrailsCrashReportView.swift */,
 				00000000000000000000001B /* SceneTrailsSupportView.swift */,
 				00000000000000000000001C /* SceneTrailsDeployHistoryView.swift */,
+				000000000000000000000032 /* SceneTrailsSupportOpsView.swift */,
+				000000000000000000000033 /* SceneTrailsSupportAutomationView.swift */,
+				000000000000000000000034 /* SceneTrailsReleaseOpsView.swift */,
 			);
 			path = SceneTrails;
 			sourceTree = "<group>";
@@ -381,6 +420,19 @@
 				000000000000000000000123 /* VenueOutreachView.swift in Sources */,
 				000000000000000000000124 /* StudioMembershipsView.swift in Sources */,
 				000000000000000000000125 /* QuickActionsView.swift in Sources */,
+				000000000000000000000129 /* SupportOpsView.swift in Sources */,
+				00000000000000000000012A /* SupportAutomationView.swift in Sources */,
+				00000000000000000000012B /* ReleaseOpsView.swift in Sources */,
+				00000000000000000000012C /* ReleaseEvidenceView.swift in Sources */,
+				00000000000000000000012D /* LaunchCommandCenterView.swift in Sources */,
+				00000000000000000000012E /* PostLaunchOptimizationView.swift in Sources */,
+				00000000000000000000012F /* ExecutiveOSView.swift in Sources */,
+				000000000000000000000130 /* SceneTrailsSupportOpsView.swift in Sources */,
+				000000000000000000000131 /* SceneTrailsSupportAutomationView.swift in Sources */,
+				000000000000000000000132 /* SceneTrailsReleaseOpsView.swift in Sources */,
+				000000000000000000000133 /* BillingView.swift in Sources */,
+				000000000000000000000134 /* ReleaseReadinessView.swift in Sources */,
+				000000000000000000000135 /* FinalQaHandoffView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
